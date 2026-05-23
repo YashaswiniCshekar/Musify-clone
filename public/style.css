@@ -1,0 +1,88 @@
+
+body {
+    margin: 0;
+    display: flex;
+    font-family: Arial;
+    background: #121212;
+    color: white;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background: black;
+    padding: 20px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header input {
+    padding: 10px;
+    width: 300px;
+    border-radius: 8px;
+    border: none;
+}
+
+.songs-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.song-card {
+    background: #1f1f1f;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.song-card:hover {
+    transform: scale(1.03);
+}
+
+.song-card img {
+    width: 100%;
+    border-radius: 10px;
+    height: 220px;
+    object-fit: cover;
+}
+
+.song-card button {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    background: #1db954;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.player {
+    position: fixed;
+    bottom: 0;
+    left: 220px;
+    right: 0;
+    background: #181818;
+    padding: 15px;
+}
